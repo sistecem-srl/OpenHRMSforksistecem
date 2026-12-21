@@ -1,0 +1,464 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ohrms_salary_advance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 16:52+0000\n"
+"PO-Revision-Date: 2026-12-21 16:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__advance
+#: model:ir.ui.menu,name:ohrms_salary_advance.parent_menu_salary_advance
+msgid "Advance"
+msgstr "Anticipo"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_form
+msgid "Approve"
+msgstr "Aprobar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__approve
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Approved"
+msgstr "Aprobado"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Approved Requests"
+msgstr "Solicitudes aprobadas"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__cancel
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__employee_contract_id
+msgid "Contract"
+msgstr "Contrato"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.actions.act_window,help:ohrms_salary_advance.action_my_salary_advance
+#: model_terms:ir.actions.act_window,help:ohrms_salary_advance.action_my_salary_advance_request_approved
+#: model_terms:ir.actions.act_window,help:ohrms_salary_advance.action_salary_advance_to_approve
+msgid "Create Requests."
+msgstr "Cree solicitudes."
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__credit
+msgid "Credit Account"
+msgstr "Cuenta de crédito"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__currency_id
+msgid "Currency"
+msgstr "Moneda"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__date
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Date"
+msgstr "Fecha"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__debit
+msgid "Debit Account"
+msgstr "Cuenta de débito"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__department
+msgid "Department"
+msgstr "Departamento"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__employee_id
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__employee_id
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__exceed_condition
+msgid "Exceed than Maximum"
+msgstr "Exceder el máximo"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__id
+msgid "ID"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__message_has_error
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_hr_payroll_structure__max_percent
+msgid "Max.Salary Advance Percentage"
+msgstr "% máximo de anticipo de sueldo"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_hr_payroll_structure__max_percent
+msgid "Maximum salary advance percentage"
+msgstr "Porcentaje máximo de anticipo de sueldo"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.ui.menu,name:ohrms_salary_advance.menu_my_salary_advance_approved
+msgid "My Approved Salary Advance"
+msgstr "Mis anticipos aprobados"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "My Requests"
+msgstr "Mis solicitudes"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "New Requests"
+msgstr "Nuevas solicitudes"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__payment_method
+msgid "Payment Method"
+msgstr "Método de pago"
+
+#. module: ohrms_salary_advance
+#: model:ir.model,name:ohrms_salary_advance.model_hr_payslip
+msgid "Payslip"
+msgstr "Boleta de pago"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__reason
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__reason
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_form
+msgid "Reject"
+msgstr "Rechazar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__reject
+msgid "Rejected"
+msgstr "Rechazado"
+
+#. module: ohrms_salary_advance
+#: model:ir.ui.menu,name:ohrms_salary_advance.menu_my_salary_advance
+msgid "Request Salary Advance"
+msgstr "Solicitar anticipo de sueldo"
+
+#. module: ohrms_salary_advance
+#. odoo-python
+#: code:addons/ohrms_salary_advance/models/salary_advance.py:0
+msgid "Request can be done after \"%s\" Days From prevoius month salary"
+msgstr "La solicitud se puede hacer \"%s\" días después del sueldo del mes anterior"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.actions.act_window,name:ohrms_salary_advance.action_my_salary_advance
+#: model:ir.actions.act_window,name:ohrms_salary_advance.action_my_salary_advance_request_approved
+#: model:ir.actions.act_window,name:ohrms_salary_advance.action_salary_advance_to_approve
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_form
+msgid "Salary Advance"
+msgstr "Anticipo de sueldo"
+
+#. module: ohrms_salary_advance
+#: model:ir.ui.menu,name:ohrms_salary_advance.menu_salary_advance
+msgid "Salary Advance To Approve"
+msgstr "Anticipos por aprobar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_hr_payroll_structure__advance_date
+msgid "Salary Advance-After days"
+msgstr "Anticipo de sueldo: días después"
+
+#. module: ohrms_salary_advance
+#: model:ir.model,name:ohrms_salary_advance.model_hr_payroll_structure
+msgid "Salary Structure"
+msgstr "Estructura salarial"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_hr_payroll_structure__advance_date
+msgid "Salary advance after days"
+msgstr "Días para solicitar anticipo"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Search"
+msgstr "Buscar"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "State"
+msgstr "Estado"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__state
+msgid "Status"
+msgstr "Estado"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_form
+msgid "Submit"
+msgstr "Enviar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__date
+msgid "Submit date"
+msgstr "Fecha de solicitud"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__submit
+msgid "Submitted"
+msgstr "Enviado"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "Submitted Requests"
+msgstr "Solicitudes enviadas"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__exceed_condition
+msgid "The Advance is greater than the maximum percentage in salary structure"
+msgstr "El anticipo supera el porcentaje máximo de la estructura salarial"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "To Approve"
+msgstr "Por aprobar"
+
+#. module: ohrms_salary_advance
+#: model_terms:ir.ui.view,arch_db:ohrms_salary_advance.view_salary_advance_filter
+msgid "To Submit"
+msgstr "Por enviar"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields.selection,name:ohrms_salary_advance.selection__salary_advance__state__waiting_approval
+msgid "Waiting Approval"
+msgstr "Esperando aprobación"
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,field_description:ohrms_salary_advance.field_salary_advance__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model.fields,help:ohrms_salary_advance.field_salary_advance__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: ohrms_salary_advance
+#: model:ir.model,name:ohrms_salary_advance.model_salary_advance
+msgid "salary.advance"
+msgstr ""
